@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: hungry-mcnulty-7da7323b37-srv
+spec:
+  selector:
+    app: hungry-mcnulty-7da7323b37
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
